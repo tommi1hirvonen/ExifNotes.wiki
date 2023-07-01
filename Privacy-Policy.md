@@ -1,0 +1,3 @@
+**Exif Notes does not collect or use your data outside your own device.** Beyond the information Google provides to developers that you can decide to provide (e.g. bug/crash reports), it uses no third-party analytics or advertising frameworks.
+
+The application can track your location if you give it the appropriate permissions, but the location data is not collected or stored outside the user's own device. Exif Notes uses the Google Geocoding API to translate between coordinates and addresses. Queries to the API are done over an encrypted connection (HTTPS).
